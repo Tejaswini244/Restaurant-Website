@@ -18,3 +18,7 @@ https://tejaswini244.github.io/Restaurant-Website/
 
 ## GitHub Repository
 https://github.com/Tejaswini244/Restaurant-Website
+
+## Website Screenshot
+
+<img width="1920" height="1200" alt="Screenshot (144)" src="https://github.com/user-attachments/assets/055cd123-4532-4469-b1fa-bb9013ffffef" />
